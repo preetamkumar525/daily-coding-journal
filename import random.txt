@@ -1,0 +1,12 @@
+import random
+import string
+
+chars = string.ascii_uppercase + string.digits
+codes = set()
+
+while len(codes) < 50000:
+    code = "SVH" + ''.join(random.choice(chars) for _ in range(11))
+    codes.add(code)
+
+for code in codes:
+    print(code)
